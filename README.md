@@ -9,4 +9,4 @@ Paper types:
 - **Section B – written questions** – 102 exam-style questions (past finals Jan 2025 & Jan 2026, tutorials, lecture-slide activities, predicted: EP/BVA, decision tables, state transition, white-box, experience-based/ATDD, spec reviews, risk-based testing, Chapter 1–3 theory) chosen by topic, self-marked against model answers.
 - **Subjective recall (Ch 1–2)** – keyword-marked written answers and memorise tables.
 
-Diagram sources are in `diagrams/`.
+Diagram sources are in `diagrams/`. Fresh set sources are in `fresh/` (rebuild with `python3 fresh/build.py inject index.html`).
